@@ -1,0 +1,39 @@
+# Git & metadata
+.git
+.gitignore
+README.md
+Jenkinsfile
+sonar-project.properties
+
+# Dependencies (installed fresh inside Docker build stages)
+node_modules
+backend/node_modules
+frontend/node_modules
+
+# Build, test & scanner artifacts
+frontend/dist
+frontend/build
+backend/coverage
+frontend/coverage
+coverage
+*.lcov
+.scannerwork
+
+# Environment & secrets (never bake local secrets into images)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode
+.idea
